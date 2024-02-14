@@ -1,8 +1,8 @@
 ## Referencing Objects
-\* - Reference All
-.ClassName - Reference Class
-.Class1.Class2 - Reference Multiple Classes
-#Id - Reference By Id
+\* \: Reference All
+.ClassName \: Reference Class
+.Class1.Class2 \: Reference Multiple Classes
+#Id \: Reference By Id
 body - Reference by element type
 ## Animating
 Item:hover - Value After Hover
