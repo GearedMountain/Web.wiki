@@ -18,3 +18,7 @@ box-sizing: border-box; Calculates Width and Height Values With Border and Paddi
 vh \: Percent Size of Actual Screen Display
 % \: Percent Size of Parent Element
 px \: Exact Pixels Size
+
+## Aligning / Positioning
+text-align: center; Aligns Text to Center of Parent
+float: left; Places Elements Beside Each Other (If Possible) Instead of Stacked
