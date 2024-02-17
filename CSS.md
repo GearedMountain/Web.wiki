@@ -40,3 +40,5 @@ When Screen is Less Than 600px, Use This Stylesheet
 text-align: center; Aligns Text to Center of Parent
 
 float: left; Places Elements Beside Each Other (If Possible) Instead of Stacked
+
+word-break:break-all; Forces Strings to Break to Follow Wrapping Rules
