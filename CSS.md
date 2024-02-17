@@ -26,6 +26,16 @@ em \: Multiplied Relative Sizing to Your Parent Element, For Example if Your Par
 
 rem \: Multiplied Relative Sizing to your HTML tag
 
+***Changing Size on Screen Scale***
+@media screen and (max-width: 600px) {
+  .col-25, .col-75, input[type=submit] {
+    width: 100%;
+    margin-top: 0;
+  }
+}
+
+When Screen is Less Than 600px, Use This Stylesheet
+
 ## Aligning / Positioning
 text-align: center; Aligns Text to Center of Parent
 
